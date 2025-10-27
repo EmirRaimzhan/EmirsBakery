@@ -1,0 +1,38 @@
+.container {
+    display: flex;
+}
+
+.container2 {
+    padding: 20px;
+}
+
+.btn {
+    font-size: 20px;
+    background-color: orange;
+    border-radius: 45px;
+    padding: 20px;
+    margin-left: 25%;
+}
+
+.btn:hover {
+    background-color: red;
+    transition-duration: 2s;
+    cursor: pointer;
+}
+
+.btn2 {
+    background-color: lightblue;
+    font-size: 20px;
+    border-radius: 45px;
+    padding: 20px;
+    margin-left: 25%;
+}
+
+.btn2:hover {
+    cursor: crosshair;
+    background-color: darkblue;
+    transition-duration: 2s;
+    }
+
+
+

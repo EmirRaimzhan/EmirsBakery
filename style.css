@@ -1,0 +1,57 @@
+h1 {
+    color: #FAF7F3;
+    text-align: center;
+}
+
+#myVideo {
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    object-fit: cover;
+    position: fixed;
+}
+
+del {
+    font-size: 30px;
+    color: red;
+    margin-left: 20px;
+}
+
+ins {
+    font-size: 30px;
+    color: green;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.btn {
+    font-size: 20px;
+    background-color: #3D74B6;
+    border: none;
+    border-radius: 20px;
+    padding: 20px;
+    margin-left: 20px;
+}
+
+.btn:hover {
+    background-color: #DC3C22;
+    transition-duration: 3s;
+    cursor: pointer;
+}
+
+img {
+    margin-left: 20px;
+}
+
+.img2 {
+    margin-top: 20px;
+}
+
+.img3 {
+    margin-top: 20px;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+}
